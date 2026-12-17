@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { Link } from 'react-router-dom'
+import { Link, useLocation } from 'react-router-dom'
 import {
   Phone,
   Mail,
@@ -17,6 +17,10 @@ import { headerSocials } from '../data/social'
 
 function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
+  const { pathname } = useLocation()
+
+  // Mobil menüde bulunulan sayfanın linki koyu görünür.
+  const isActive = (to) => (to === '/' ? pathname === '/' : pathname.startsWith(to))
 
   return (
     <header className="flex flex-col">
@@ -100,39 +104,62 @@ function Header() {
             </button>
           </div>
 
-          {/* Mobil aksiyonlar */}
-          <div className="flex md:hidden flex-row items-center gap-5 text-text-dark">
-            <button type="button" aria-label="Search">
-              <Search size={24} />
-            </button>
-            <button type="button" aria-label="Cart">
-              <ShoppingCart size={24} />
-            </button>
-            <button
-              type="button"
-              aria-label={isMenuOpen ? 'Close menu' : 'Open menu'}
-              aria-expanded={isMenuOpen}
-              onClick={() => setIsMenuOpen((open) => !open)}
-            >
-              {isMenuOpen ? <X size={24} /> : <Menu size={24} />}
-            </button>
-          </div>
+          {/* Mobil menü düğmesi (tasarımda kapalı çubukta yalnızca bu var) */}
+          <button
+            type="button"
+            aria-label={isMenuOpen ? 'Close menu' : 'Open menu'}
+            aria-expanded={isMenuOpen}
+            onClick={() => setIsMenuOpen((open) => !open)}
+            className="flex md:hidden text-text-second"
+          >
+            {isMenuOpen ? <X size={24} /> : <Menu size={24} />}
+          </button>
         </div>
 
-        {/* Mobil menü */}
+        {/* Mobil menü: linkler, altında Login / Register ve ikonlar */}
         {isMenuOpen && (
-          <nav className="flex md:hidden flex-col items-center gap-[30px] py-12">
-            {navLinks.map((item) => (
+          <div className="flex md:hidden flex-col items-center gap-5 pt-12 pb-6">
+            <nav className="flex flex-col items-center gap-[30px]">
+              {navLinks.map((item) => (
+                <Link
+                  key={item.label}
+                  to={item.to}
+                  onClick={() => setIsMenuOpen(false)}
+                  className={`text-mobile-menu ${
+                    isActive(item.to) ? 'text-text-dark' : 'text-text-second'
+                  }`}
+                >
+                  {item.label}
+                </Link>
+              ))}
+            </nav>
+
+            <div className="flex flex-col items-center text-primary">
               <Link
-                key={item.label}
-                to={item.to}
+                to="/login"
                 onClick={() => setIsMenuOpen(false)}
-                className="text-mobile-menu text-text-second"
+                className="flex flex-row items-center gap-1.5 p-[15px]"
               >
-                {item.label}
+                <User size={28} />
+                <span className="text-mobile-menu">Login / Register</span>
               </Link>
-            ))}
-          </nav>
+              <button type="button" aria-label="Search" className="flex p-[15px]">
+                <Search size={34} />
+              </button>
+              <button type="button" aria-label="Cart" className="flex flex-row items-center gap-1.5 p-[15px]">
+                <ShoppingCart size={34} />
+                <span className="text-small">1</span>
+              </button>
+              <button
+                type="button"
+                aria-label="Favorites"
+                className="flex flex-row items-center gap-1.5 p-[15px]"
+              >
+                <Heart size={30} />
+                <span className="text-small">1</span>
+              </button>
+            </div>
+          </div>
         )}
       </div>
     </header>
