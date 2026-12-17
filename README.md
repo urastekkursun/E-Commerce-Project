@@ -2,7 +2,7 @@
 
 React tabanlı e-ticaret uygulaması.
 
-**Canlı:** https://e-commerce-project-inward1.vercel.app
+**Canlı:** https://e-commerce-project-jtlk.vercel.app/
 
 ## Teknolojiler
 
