@@ -1,5 +1,6 @@
 import { Switch, Route } from 'react-router-dom'
 import HomePage from '../pages/HomePage'
+import ShopPage from '../pages/ShopPage'
 
 // Sayfa bileşenlerini ve routing tanımlarını tutan layout konteyneri.
 function PageContent() {
@@ -10,10 +11,11 @@ function PageContent() {
           <HomePage />
         </Route>
 
-        {/* T03+ gerçek sayfalarla değiştirilecek yer tutucular */}
         <Route path="/shop">
-          <Placeholder title="Shop" />
+          <ShopPage />
         </Route>
+
+        {/* T04+ gerçek sayfalarla değiştirilecek yer tutucular */}
         <Route path="/about">
           <Placeholder title="About" />
         </Route>
