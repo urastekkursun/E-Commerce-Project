@@ -15,14 +15,7 @@ function BestsellerProducts() {
 
         <div className="flex flex-col md:flex-row md:flex-wrap md:justify-center items-center gap-[30px] py-2">
           {bestsellerProducts.map((product) => (
-            <ProductCard
-              key={product.id}
-              variant={product.variant}
-              title={product.title}
-              category={product.category}
-              oldPrice={product.oldPrice}
-              newPrice={product.newPrice}
-            />
+            <ProductCard key={product.id} product={product} />
           ))}
         </div>
 

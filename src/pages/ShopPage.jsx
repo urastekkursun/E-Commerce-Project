@@ -23,11 +23,7 @@ function ShopPage() {
             {shopProducts.map((product, index) => (
               <ProductCard
                 key={product.id}
-                variant={product.variant}
-                title={product.title}
-                category={product.category}
-                oldPrice={product.oldPrice}
-                newPrice={product.newPrice}
+                product={product}
                 colors={productColors}
                 // mobilde ilk 4 ürün yeterli, tasarım da öyle
                 className={`md:w-[239px] ${index >= 4 ? 'hidden md:flex' : ''}`}
