@@ -2,6 +2,7 @@ import { Switch, Route } from 'react-router-dom'
 import HomePage from '../pages/HomePage'
 import ShopPage from '../pages/ShopPage'
 import ProductDetailPage from '../pages/ProductDetailPage'
+import ContactPage from '../pages/ContactPage'
 import { PRODUCT_ROUTE } from '../utils/productUrl'
 
 // Sayfa bileşenlerini ve routing tanımlarını tutan layout konteyneri.
@@ -21,15 +22,16 @@ function PageContent() {
           <ProductDetailPage />
         </Route>
 
+        <Route path="/contact">
+          <ContactPage />
+        </Route>
+
         {/* Gerçek sayfalarla değiştirilecek yer tutucular */}
         <Route path="/about">
           <Placeholder title="About" />
         </Route>
         <Route path="/blog">
           <Placeholder title="Blog" />
-        </Route>
-        <Route path="/contact">
-          <Placeholder title="Contact" />
         </Route>
         <Route path="/pages">
           <Placeholder title="Pages" />
