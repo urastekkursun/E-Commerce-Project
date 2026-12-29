@@ -3,6 +3,7 @@ export const navLinks = [
   { label: 'Home', to: '/' },
   { label: 'Shop', to: '/shop', hasDropdown: true },
   { label: 'About', to: '/about' },
+  { label: 'Team', to: '/team' },
   { label: 'Blog', to: '/blog' },
   { label: 'Contact', to: '/contact' },
   { label: 'Pages', to: '/pages' },

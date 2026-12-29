@@ -68,7 +68,7 @@ function Header() {
           </Link>
 
           {/* Desktop menü */}
-          <nav className="hidden md:flex flex-row items-center gap-[15px]">
+          <nav className="hidden md:flex flex-row items-center gap-2 lg:gap-[15px]">
             {navLinks.map((item) => (
               <Link
                 key={item.label}

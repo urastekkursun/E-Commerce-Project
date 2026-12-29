@@ -7,6 +7,7 @@ function SectionHeading({
   hideTaglineOnMobile = false,
   taglineClassName = 'text-h4 text-text-second',
   titleClassName = 'text-h3 text-text-dark',
+  descriptionClassName = 'max-w-[347px]',
 }) {
   return (
     <div className="flex flex-col items-center gap-2.5 text-center">
@@ -17,7 +18,7 @@ function SectionHeading({
       )}
       <h2 className={titleClassName}>{title}</h2>
       {description && (
-        <p className="text-paragraph text-text-second max-w-[347px]">{description}</p>
+        <p className={`text-paragraph text-text-second ${descriptionClassName}`}>{description}</p>
       )}
     </div>
   )
