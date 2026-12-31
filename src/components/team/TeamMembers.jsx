@@ -1,5 +1,5 @@
-import Placeholder from '../Placeholder'
 import SectionHeading from '../SectionHeading'
+import TeamCard from '../TeamCard'
 import { teamMembers } from '../../data/team'
 
 function TeamMembers() {
@@ -15,15 +15,7 @@ function TeamMembers() {
 
         <div className="flex flex-col md:flex-row md:flex-wrap items-center md:items-stretch md:justify-center gap-[30px] md:gap-10">
           {teamMembers.map((member) => (
-            <div
-              key={member.id}
-              className="flex flex-col items-center gap-2.5 w-[230px] px-5 py-[30px] bg-white text-center"
-            >
-              <Placeholder variant={member.variant} className="w-32 h-32 rounded-full" />
-              <p className="text-h6 text-primary">{member.job}</p>
-              <h3 className="text-h5 text-text-dark">{member.name}</h3>
-              <p className="text-paragraph text-text-second">{member.description}</p>
-            </div>
+            <TeamCard key={member.id} member={member} />
           ))}
         </div>
       </div>
