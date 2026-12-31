@@ -9,7 +9,7 @@ function BestsellerProducts() {
         <SectionHeading
           tagline="Featured Products"
           title="BESTSELLER PRODUCTS"
-          description="Problems trying to resolve the conflict between the two major realms of Classical physics: Newtonian mechanics"
+          description="Discover the pieces our customers love most, from everyday essentials to standout seasonal styles"
           hideTaglineOnMobile
         />
 

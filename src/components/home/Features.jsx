@@ -30,7 +30,7 @@ function Features() {
         <SectionHeading
           tagline="Featuring Products"
           title="THE BEST SERVICES"
-          description="Problems trying to resolve the conflict between the two major realms of Classical physics: Newtonian mechanics"
+          description="From choosing the right size to delivery at your door, we make shopping for clothes simple and enjoyable"
         />
 
         <div className="flex flex-col lg:flex-row lg:justify-center items-center lg:items-start gap-[30px] w-full">

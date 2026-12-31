@@ -11,9 +11,8 @@ function TeamMembers() {
           titleClassName="text-h2 text-text-dark max-w-[299px] md:max-w-none"
           description={
             <>
-              Problems trying to resolve <br className="md:hidden" />
-              the conflict between <br className="hidden md:block" />
-              the two major realms of Classical physics: Newtonian&nbsp;mechanics
+              Meet the people who choose our collections, <br className="hidden md:block" />
+              prepare your orders and help you find the right&nbsp;style
             </>
           }
           descriptionClassName="max-w-[298px] md:max-w-[469px]"
