@@ -10,7 +10,11 @@ function ShopCategories() {
             key={category.id}
             className="relative flex flex-col items-center justify-center w-full md:w-[205px] h-[300px] md:h-[223px] overflow-hidden"
           >
-            <Placeholder variant={category.variant} className="absolute inset-0 w-full h-full" />
+            <Placeholder
+              variant={category.variant}
+              showIcon={false}
+              className="absolute inset-0 w-full h-full"
+            />
             <div className="absolute inset-0 bg-black/25" />
             <div className="relative flex flex-col items-center text-white text-center">
               <h2 className="text-h5">{category.title}</h2>
