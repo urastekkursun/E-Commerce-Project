@@ -4,6 +4,7 @@ import ShopPage from '../pages/ShopPage'
 import ProductDetailPage from '../pages/ProductDetailPage'
 import ContactPage from '../pages/ContactPage'
 import TeamPage from '../pages/TeamPage'
+import AboutPage from '../pages/AboutPage'
 import { PRODUCT_ROUTE } from '../utils/productUrl'
 
 // Sayfa bileşenlerini ve routing tanımlarını tutan layout konteyneri.
@@ -31,10 +32,11 @@ function PageContent() {
           <TeamPage />
         </Route>
 
-        {/* Gerçek sayfalarla değiştirilecek yer tutucular */}
         <Route path="/about">
-          <Placeholder title="About" />
+          <AboutPage />
         </Route>
+
+        {/* Gerçek sayfalarla değiştirilecek yer tutucular */}
         <Route path="/blog">
           <Placeholder title="Blog" />
         </Route>

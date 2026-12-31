@@ -1,4 +1,4 @@
-// image yerine variant: Placeholder bileşeni bu sayıya göre geometrik bir kompozisyon çizer.
+// Gerçek fotoğraflar gelene kadar image yerine variant var; galeride key olarak kullanılıyor.
 const products = Array.from({ length: 12 }, (_, i) => ({
   id: i + 1,
   title: 'Graphic Design',
@@ -16,7 +16,7 @@ const products = Array.from({ length: 12 }, (_, i) => ({
   colors: ['bg-primary', 'bg-[#2DC071]', 'bg-alert', 'bg-text-dark'],
 }))
 
-// Bestseller bölümü tasarımda 10 kart gösteriyor; kompozisyonlar dönüşümlü kullanılıyor.
+// Bestseller bölümü tasarımda 10 kart gösteriyor.
 export const bestsellerProducts = products.slice(0, 10)
 
 export const shopProducts = products

@@ -5,7 +5,7 @@ import Placeholder from '../Placeholder'
 function ShopCard({ title, variant, className }) {
   return (
     <div className={`relative flex flex-col overflow-hidden ${className}`}>
-      <Placeholder variant={variant} className="absolute inset-0 w-full h-full" />
+      <Placeholder variant={variant} showIcon={false} className="absolute inset-0 w-full h-full" />
       <div className="relative flex flex-col justify-center gap-5 mt-auto w-full md:w-[65%] px-9 py-10 bg-card-overlay">
         <h3 className="text-h3 text-white">{title}</h3>
         <Link

@@ -1,4 +1,4 @@
-// Fotoğraflar gelene kadar kartlarda yer tutucu şekil (variant) gösterilir.
+// Fotoğraflar gelene kadar kartlarda gri yer tutucu kutu gösterilir.
 export const teamMembers = [
   {
     id: 1,
