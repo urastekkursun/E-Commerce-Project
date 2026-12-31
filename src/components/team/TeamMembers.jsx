@@ -9,12 +9,7 @@ function TeamMembers() {
         <SectionHeading
           title="Meet Our Team"
           titleClassName="text-h2 text-text-dark max-w-[299px] md:max-w-none"
-          description={
-            <>
-              Meet the people who choose our collections, <br className="hidden md:block" />
-              prepare your orders and help you find the right&nbsp;style
-            </>
-          }
+          description="Meet the people who plan, design and build this store"
           descriptionClassName="max-w-[298px] md:max-w-[469px]"
         />
 
